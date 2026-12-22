@@ -1,6 +1,6 @@
 # Ordering API
 
-API de pedidos en .NET 8 con Clean Architecture, MediatR, EF Core (SQLite) y autenticación JWT.
+API de pedidos en .NET 10 con Clean Architecture, MediatR, EF Core (SQLite) y autenticación JWT.
 
 ## Estructura
 
@@ -16,7 +16,7 @@ tests/
 
 ## Requisitos
 
-- SDK de **.NET 8**.
+- SDK de **.NET 10**.
 
 ## Ejecutar
 
